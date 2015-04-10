@@ -1,6 +1,7 @@
 Welcome to the JLP_Iterative_Lasso_Q wiki!
 
-fitObj = iLasso(X, Y, CV, ...)
+### The inputs for the iterative lasso procedure
+`fitObj = iLasso(X, Y, CV, ...)`
 * X: matrix - numItems x numVoxels
 * Y: binary vector - numItems x 1 (code target items with 1)
 * CV: binary matrix - numItems x nCV (code the test items with 1)
