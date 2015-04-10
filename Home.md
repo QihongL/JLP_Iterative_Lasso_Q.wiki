@@ -7,7 +7,7 @@ fitObj = iLasso(X, Y, CV, ...)
 
 
 
-# 1. Get data into MATLAB
+### 1. Get data into MATLAB
 
 First of all, we need to pick a format 
 
