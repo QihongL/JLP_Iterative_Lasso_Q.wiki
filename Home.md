@@ -1,6 +1,6 @@
 Welcome to the JLP_Iterative_Lasso_Q wiki!
 
-### The inputs for the iterative lasso procedure
+### 1. The inputs for the iterative lasso procedure
 `fitObj = iLasso(X, Y, CV, ...)`
 * X: matrix - numItems x numVoxels
 * Y: binary vector - numItems x 1 (code target items with 1)
@@ -8,7 +8,7 @@ Welcome to the JLP_Iterative_Lasso_Q wiki!
 
 
 
-### 1. Get data into MATLAB
+### 2. Get data into MATLAB
 
 First of all, we need to pick a format 
 
